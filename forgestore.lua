@@ -3,7 +3,6 @@
 -- Compatible with DarkRP, ULX, SAM and any admin mod
 -- Place in: garrysmod/lua/autorun/server/
 --
--- Contrat réel de l'API:
 --   GET  /api/plugin/queue            -> {meta={execute_offline}, players=[...]}
 --   GET  /api/plugin/queue/offline    -> {commands=[{id,command,player={name,uuid},conditions={delay}}]}
 --   GET  /api/plugin/queue/online/{p} -> {commands=[...]} (joueurs listés ET connectés)
